@@ -1,5 +1,7 @@
 # Paper Hand
 
+![Paper Hand type specimen showing the Paper & Slate logo, example characters and available weights](readme-banner.png)
+
 Informal handwriting typography for classroom prompts, notes and approachable headings. Part of the Paper & Slate type family.
 
 **Version 0.100 · Regular 400 and Bold 700 (2 faces).**
