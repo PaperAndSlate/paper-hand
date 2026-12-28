@@ -1,0 +1,102 @@
+{
+  "family": "Paper Hand",
+  "version": "0.100",
+  "fonts": [
+    {
+      "family": "Paper Hand",
+      "version": "0.100",
+      "style": "Bold",
+      "weight": 700,
+      "italic": false,
+      "format": "otf",
+      "path": "fonts/PaperHand-Bold.otf",
+      "bytes": 389352,
+      "sha256": "0f34b0cb3f1ad0198bcaf69883a6a67cbaa319c6a375433b4e21f81fe244d152",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Paper Hand",
+      "version": "0.100",
+      "style": "Bold",
+      "weight": 700,
+      "italic": false,
+      "format": "ttf",
+      "path": "fonts/PaperHand-Bold.ttf",
+      "bytes": 401580,
+      "sha256": "d97f740b7d1031d83ba16865f940f2960d4d029ddb325fc8c9faa408c6fca95c",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Paper Hand",
+      "version": "0.100",
+      "style": "Bold",
+      "weight": 700,
+      "italic": false,
+      "format": "woff",
+      "path": "fonts/PaperHand-Bold.woff",
+      "bytes": 176904,
+      "sha256": "e6c710ee3dbd01fc54be68a06befe1437b78c8cc1516603638d06c34d805d5b2",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Paper Hand",
+      "version": "0.100",
+      "style": "Bold",
+      "weight": 700,
+      "italic": false,
+      "format": "woff2",
+      "path": "fonts/PaperHand-Bold.woff2",
+      "bytes": 123416,
+      "sha256": "9b1510500c8a28bfacf27fad6ef083ed8b5202d48f45564a7c9d6e29c400d2a0",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Paper Hand",
+      "version": "0.100",
+      "style": "Regular",
+      "weight": 400,
+      "italic": false,
+      "format": "otf",
+      "path": "fonts/PaperHand-Regular.otf",
+      "bytes": 382896,
+      "sha256": "05a71fa92bf0c0ca80725b84e4974d67ce8046b2267c51d62e1f3556695d6995",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Paper Hand",
+      "version": "0.100",
+      "style": "Regular",
+      "weight": 400,
+      "italic": false,
+      "format": "ttf",
+      "path": "fonts/PaperHand-Regular.ttf",
+      "bytes": 400848,
+      "sha256": "2e70f7922df8018e48343baea334febfbe1aace7f2bbf2cdce4672cb62049737",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Paper Hand",
+      "version": "0.100",
+      "style": "Regular",
+      "weight": 400,
+      "italic": false,
+      "format": "woff",
+      "path": "fonts/PaperHand-Regular.woff",
+      "bytes": 170384,
+      "sha256": "ce700c6917e1bae0e4a8291e3f441a75426e1090b254fb584d0fb6086747383e",
+      "license": "OFL-1.1"
+    },
+    {
+      "family": "Paper Hand",
+      "version": "0.100",
+      "style": "Regular",
+      "weight": 400,
+      "italic": false,
+      "format": "woff2",
+      "path": "fonts/PaperHand-Regular.woff2",
+      "bytes": 114992,
+      "sha256": "5eea59e594ce52f3872c25abae7f1a618da28b3fd2125c1340842f7ec53328ba",
+      "license": "OFL-1.1"
+    }
+  ]
+}
